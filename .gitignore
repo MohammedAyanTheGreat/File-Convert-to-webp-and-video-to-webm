@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+*.pyo
+
+build/
+dist/
+*.egg-info/
+
+.venv/
+venv/
+env/
+
+*.log
+*.tmp
+
+# PyInstaller local output/spec noise.
+*.manifest
+converter_v3.spec
+
+# Older local experiments kept out of the public V3 release.
+converter.py
+converter_v2.py
+convert_software.py
+cr2topng.py
+extractframes.py
+
+# OS/editor files.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
